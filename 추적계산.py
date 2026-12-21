@@ -132,7 +132,13 @@ for name,quote in data.items():
         closing=pd.Series({d: m.at[codes[name],'TDD_CLSPRC'] for d,m in markets.items() if codes[name] in m.index})
     prev=asof-pd.offsets.BDay(1)
     assert prev in series and closing.loc[prev]>0 and closing.loc[asof]>0,name
-    krx=float(str(official.at[codes[name],'TDD_CLSPRC']).replace(',',''))
+    if codes[name] in official.index:
+        krx=float(str(official.at[codes[name],'TDD_CLSPRC']).replace(',',''))
+    elif live and prev in markets and codes[name] in markets[prev].index:
+        # 11/23 스냅샷 이후 새로 선정된 종목은 같은 날의 KRX 일별매매정보로 대조한다.
+        krx=float(markets[prev].at[codes[name],'TDD_CLSPRC'])
+    else:
+        raise ValueError(('공식 기준 종가 없음',name))
     assert abs(closing.loc[prev]/krx-1)<.0001,(name,closing.loc[prev],krx)
     # 국내 장 마감 확정 종가. 전날 배당조정 평가액에 오늘 가격 등락률을 연결한다.
     series.loc[asof]=series.loc[prev]*closing.loc[asof]/closing.loc[prev]

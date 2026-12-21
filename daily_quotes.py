@@ -45,13 +45,22 @@ def extend_total_return(series, code, markets, first, end, directory):
         raise ValueError(f'{code} 배당조정 시세 누락')
     # 무거래 종목의 벤더 과거가격은 수정 기준이 다를 수 있다. 양쪽에서
     # 가격이 그대로이고 발행주식 수도 그대로인 구간만 평가액을 유지한다.
-    same_level=np.isclose(obs.close,raw,rtol=1e-5,atol=.01)
+    # 벤더는 이후의 기업행위(권리락·무상증자 등)로 과거 종가를 소급 조정한다. 그래서 수준이 아니라
+    # 벤더 종가/공식 종가 비율을 비교한다. 비율은 기업행위가 없는 날 일정해야 하고, 기업행위 날에는
+    # 거래소 기준가(종가-대비)가 전일 종가와 다른 만큼만 바뀌어야 하며, 마지막 날에는 1이어야 한다.
+    ratio=obs.close.to_numpy()/raw
+    frozen=False
     for i in range(1,len(days)):
         prev,cur=markets[days[i-1]].loc[code],markets[days[i]].loc[code]
         frozen=(cur.ACC_TRDVAL==0 and cur.TDD_CLSPRC==prev.TDD_CLSPRC
                 and cur.CMPPREVDD_PRC==0 and cur.LIST_SHRS==prev.LIST_SHRS
                 and obs.close.iloc[i]==obs.close.iloc[i-1] and obs.adj.iloc[i]==obs.adj.iloc[i-1])
-        if not (frozen or (same_level[i-1] and same_level[i])):
+        base=(cur.TDD_CLSPRC-cur.CMPPREVDD_PRC)/prev.TDD_CLSPRC
+        # 기업행위 날의 거래소 기준가는 호가단위로 반올림되므로 그날만 0.2%까지 허용한다.
+        if not (frozen or np.isclose(ratio[i-1]/ratio[i],base,rtol=2e-4 if base==1 else 2e-3,atol=0)):
             raise ValueError(f'{code} {days[i].date()} 공식 종가 또는 기업행위 확인 필요')
+    # 거래가 멈춘 종목은 벤더 가격 기준이 다를 수 있어 평가액만 유지하고, 그 밖에는 마지막 날 수준이 같아야 한다.
+    if not frozen and not np.isclose(ratio[-1],1,rtol=1e-5,atol=0):
+        raise ValueError(f'{code} {days[-1].date()} 공식 종가 확인 필요')
     extension = series.at[first]*obs.adj.iloc[1:]/obs.at[first,'adj']
     return pd.concat([series,extension])
