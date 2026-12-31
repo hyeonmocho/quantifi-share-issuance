@@ -34,8 +34,9 @@ def main():
     if not issued:
         paths.append('보고서/후속_청산주문.csv')
     if issued:
-        paths+=['성과/추적_일별수익률_NAV.csv','성과/추적_리밸런싱.csv','성과/시세점검.csv']
-        jobs=[['추적계산.py','--daily'],['daily_nav.py']]
+        paths+=['성과/추적_일별수익률_NAV.csv','성과/추적_리밸런싱.csv','성과/시세점검.csv',
+                '성과/롱숏분해_월별.csv','성과/롱숏분해_일별.csv','보고서/롱숏분해.svg']
+        jobs=[['추적계산.py','--daily'],['daily_nav.py'],['롱숏그래프.py']]
     for job in jobs:
         result=run([sys.executable.replace('pythonw.exe','python.exe'),*job],env=env,capture_output=True)
         logging.info(result.stdout[-1500:])

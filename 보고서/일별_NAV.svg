@@ -9,7 +9,7 @@
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
-      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+      <dc:title>Matplotlib v3.11.0, https://matplotlib.org/</dc:title>
      </cc:Agent>
     </dc:creator>
    </cc:Work>
@@ -131,12 +131,12 @@ z
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m390b837db7" x="262.845646" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m390b837db7" x="254.978182" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
       <!-- 10.01 -->
-      <g transform="translate(250.736271 306.598047) scale(0.1 -0.1)">
+      <g transform="translate(242.868807 306.598047) scale(0.1 -0.1)">
        <use xlink:href="#MalgunGothic-14"/>
        <use xlink:href="#MalgunGothic-13" transform="translate(55.078125 0)"/>
        <use xlink:href="#MalgunGothic-11" transform="translate(110.15625 0)"/>
@@ -148,12 +148,12 @@ z
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m390b837db7" x="425.439904" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m390b837db7" x="409.442727" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
       <!-- 11.01 -->
-      <g transform="translate(413.330529 306.598047) scale(0.1 -0.1)">
+      <g transform="translate(397.333352 306.598047) scale(0.1 -0.1)">
        <use xlink:href="#MalgunGothic-14"/>
        <use xlink:href="#MalgunGothic-14" transform="translate(55.078125 0)"/>
        <use xlink:href="#MalgunGothic-11" transform="translate(110.15625 0)"/>
@@ -165,12 +165,12 @@ z
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m390b837db7" x="582.789187" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m390b837db7" x="558.924545" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
       <!-- 12.01 -->
-      <g transform="translate(570.679812 306.598047) scale(0.1 -0.1)">
+      <g transform="translate(546.81517 306.598047) scale(0.1 -0.1)">
        <defs>
         <path id="MalgunGothic-15" d="M 2519 3372 
 Q 2519 3784 2275 4018 
@@ -206,15 +206,32 @@ z
       </g>
      </g>
     </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m390b837db7" x="713.389091" y="291.6" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 01.01 -->
+      <g transform="translate(701.279716 306.598047) scale(0.1 -0.1)">
+       <use xlink:href="#MalgunGothic-13"/>
+       <use xlink:href="#MalgunGothic-14" transform="translate(55.078125 0)"/>
+       <use xlink:href="#MalgunGothic-11" transform="translate(110.15625 0)"/>
+       <use xlink:href="#MalgunGothic-13" transform="translate(132.03125 0)"/>
+       <use xlink:href="#MalgunGothic-14" transform="translate(187.109375 0)"/>
+      </g>
+     </g>
+    </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
-     <g id="line2d_5">
+     <g id="line2d_6">
       <path d="M 75.6 271.089062 
 L 733.32 271.089062 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #e0e2e6; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_6">
+     <g id="line2d_7">
       <defs>
        <path id="m0d6ca582e8" d="M 0 0 
 L -3.5 0 
@@ -224,7 +241,7 @@ L -3.5 0
        <use xlink:href="#m0d6ca582e8" x="75.6" y="271.089062" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_5">
+     <g id="text_6">
       <!-- 0.7 -->
       <g transform="translate(55.396875 275.088085) scale(0.1 -0.1)">
        <defs>
@@ -249,17 +266,17 @@ z
      </g>
     </g>
     <g id="ytick_2">
-     <g id="line2d_7">
+     <g id="line2d_8">
       <path d="M 75.6 228.259609 
 L 733.32 228.259609 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #e0e2e6; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_8">
+     <g id="line2d_9">
       <g>
        <use xlink:href="#m0d6ca582e8" x="75.6" y="228.259609" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_6">
+     <g id="text_7">
       <!-- 0.8 -->
       <g transform="translate(55.396875 232.258633) scale(0.1 -0.1)">
        <defs>
@@ -311,17 +328,17 @@ z
      </g>
     </g>
     <g id="ytick_3">
-     <g id="line2d_9">
+     <g id="line2d_10">
       <path d="M 75.6 185.430157 
 L 733.32 185.430157 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #e0e2e6; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_10">
+     <g id="line2d_11">
       <g>
        <use xlink:href="#m0d6ca582e8" x="75.6" y="185.430157" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_7">
+     <g id="text_8">
       <!-- 0.9 -->
       <g transform="translate(55.396875 189.42918) scale(0.1 -0.1)">
        <use xlink:href="#MalgunGothic-13"/>
@@ -331,17 +348,17 @@ L 733.32 185.430157
      </g>
     </g>
     <g id="ytick_4">
-     <g id="line2d_11">
+     <g id="line2d_12">
       <path d="M 75.6 142.600704 
 L 733.32 142.600704 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #e0e2e6; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_12">
+     <g id="line2d_13">
       <g>
        <use xlink:href="#m0d6ca582e8" x="75.6" y="142.600704" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_8">
+     <g id="text_9">
       <!-- 1.0 -->
       <g transform="translate(55.396875 146.599727) scale(0.1 -0.1)">
        <use xlink:href="#MalgunGothic-14"/>
@@ -351,17 +368,17 @@ L 733.32 142.600704
      </g>
     </g>
     <g id="ytick_5">
-     <g id="line2d_13">
+     <g id="line2d_14">
       <path d="M 75.6 99.771251 
 L 733.32 99.771251 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #e0e2e6; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
-     <g id="line2d_14">
+     <g id="line2d_15">
       <g>
        <use xlink:href="#m0d6ca582e8" x="75.6" y="99.771251" style="stroke: #000000; stroke-width: 0.8"/>
       </g>
      </g>
-     <g id="text_9">
+     <g id="text_10">
       <!-- 1.1 -->
       <g transform="translate(55.396875 103.770275) scale(0.1 -0.1)">
        <use xlink:href="#MalgunGothic-14"/>
@@ -370,7 +387,7 @@ L 733.32 99.771251
       </g>
      </g>
     </g>
-    <g id="text_10">
+    <g id="text_11">
      <!-- NAV -->
      <g transform="translate(49.394922 202.580469) rotate(-90) scale(0.1 -0.1)">
       <defs>
@@ -432,173 +449,179 @@ z
      </g>
     </g>
    </g>
-   <g id="line2d_15">
+   <g id="line2d_16">
     <path d="M 75.6 142.600704 
 L 733.32 142.600704 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #737982; stroke-width: 0.8"/>
    </g>
-   <g id="line2d_16">
-    <path d="M 105.496364 142.600704 
-L 110.74134 160.034398 
-L 115.986316 159.520588 
-L 121.231292 152.072334 
-L 136.96622 130.695447 
-L 142.211196 132.730772 
-L 147.456172 126.943438 
-L 152.701148 127.931228 
-L 157.946124 136.658033 
-L 173.681053 152.347163 
-L 178.926029 155.680953 
-L 184.171005 148.674815 
-L 189.415981 149.383793 
-L 194.660957 136.65405 
-L 210.395885 127.919279 
-L 215.640861 127.465214 
-L 220.885837 122.358978 
-L 247.110718 137.032437 
-L 252.355694 137.482519 
-L 257.60067 140.003773 
-L 262.845646 130.978241 
-L 268.090622 129.157999 
-L 289.070526 134.423557 
-L 294.315502 143.265869 
-L 299.560478 154.860451 
-L 320.540383 170.633224 
-L 325.785359 195.666527 
-L 331.030335 197.757615 
-L 336.275311 228.07639 
-L 341.520287 221.122031 
-L 357.255215 215.888338 
-L 362.500191 228.841131 
-L 367.745167 215.991897 
-L 372.990144 229.14384 
-L 378.23512 227.251904 
-L 393.970048 231.736789 
-L 399.215024 219.962971 
-L 404.46 193.941878 
-L 409.704976 198.136002 
-L 414.949952 212.510734 
-L 430.68488 204.20613 
-L 435.929856 218.13078 
-L 441.174833 216.704858 
-L 446.419809 237.20548 
-L 451.664785 258.932874 
-L 467.399713 260.876589 
-L 472.644689 246.553637 
-L 477.889665 236.990397 
-L 483.134641 238.882333 
-L 488.379617 242.383411 
-L 504.114545 255.615015 
-L 509.359522 263.90767 
-L 514.604498 257.148479 
-L 519.849474 252.424613 
-L 525.09445 270.041527 
-L 540.829378 279.803917 
-L 546.074354 260.74515 
-L 551.31933 282.6 
-L 556.564306 281.297551 
-L 561.809282 268.778908 
-L 577.544211 248.266337 
-L 582.789187 244.064247 
-L 588.034163 239.790463 
-L 593.279139 229.259348 
-L 598.524115 247.214818 
-L 614.259043 249.369634 
-L 619.504019 243.363235 
-L 624.748995 248.776164 
-L 629.993971 242.733917 
-L 635.238947 261.724973 
-L 650.973876 258.060592 
-L 656.218852 265.847403 
-L 661.463828 263.465555 
-L 666.708804 255.901793 
-L 671.95378 255.885861 
-L 687.688708 246.697025 
-L 692.933684 255.431796 
-L 698.17866 252.826899 
-L 703.423636 250.815472 
-" clip-path="url(#p998a6ab966)" style="fill: none; stroke: #2b2f36; stroke-opacity: 0.75; stroke-width: 1.6; stroke-linecap: square"/>
-   </g>
    <g id="line2d_17">
     <path d="M 105.496364 142.600704 
-L 110.74134 145.960086 
-L 115.986316 148.334305 
-L 121.231292 157.201551 
-L 136.96622 155.382456 
-L 142.211196 140.756693 
-L 147.456172 146.560114 
-L 152.701148 146.439401 
-L 157.946124 145.370904 
-L 173.681053 146.597152 
-L 178.926029 147.842192 
-L 184.171005 149.102421 
-L 189.415981 144.942178 
-L 194.660957 148.652275 
-L 210.395885 144.994407 
-L 215.640861 138.922024 
-L 220.885837 139.853921 
-L 247.110718 143.823072 
-L 252.355694 134.710745 
-L 257.60067 138.39897 
-L 262.845646 140.143328 
-L 268.090622 143.010265 
-L 289.070526 150.222994 
-L 294.315502 149.795846 
-L 299.560478 145.004168 
-L 320.540383 139.626854 
-L 325.785359 134.116357 
-L 331.030335 141.818605 
-L 336.275311 141.482921 
-L 341.520287 136.388633 
-L 357.255215 135.433588 
-L 362.500191 134.423322 
-L 367.745167 131.800911 
-L 372.990144 129.671978 
-L 378.23512 130.570468 
-L 393.970048 134.012752 
-L 399.215024 126.715998 
-L 404.46 126.292262 
-L 409.704976 118.801444 
-L 414.949952 121.482169 
-L 430.68488 123.988836 
-L 435.929856 120.195198 
-L 441.174833 123.878292 
-L 446.419809 122.59268 
-L 451.664785 122.531036 
-L 467.399713 119.493604 
-L 472.644689 122.371446 
-L 477.889665 119.144314 
-L 483.134641 121.077973 
-L 488.379617 120.842791 
-L 504.114545 116.589271 
-L 509.359522 116.007018 
-L 514.604498 116.64064 
-L 519.849474 124.572825 
-L 525.09445 119.093345 
-L 540.829378 125.978801 
-L 546.074354 125.634414 
-L 551.31933 125.121706 
-L 556.564306 123.238893 
-L 561.809282 125.968046 
-L 577.544211 129.402873 
-L 582.789187 134.122508 
-L 588.034163 131.129576 
-L 593.279139 133.546099 
-L 598.524115 126.455361 
-L 614.259043 129.068416 
-L 619.504019 123.21787 
-L 624.748995 124.951659 
-L 629.993971 129.788868 
-L 635.238947 125.677751 
-L 650.973876 126.330379 
-L 656.218852 130.383958 
-L 661.463828 125.499492 
-L 666.708804 119.32073 
-L 671.95378 122.59978 
-L 687.688708 120.329618 
-L 692.933684 109.385975 
-L 698.17866 109.254194 
-L 703.423636 102.6 
+L 110.479091 160.034398 
+L 115.461818 159.520588 
+L 120.444545 152.072334 
+L 135.392727 130.695447 
+L 140.375455 132.730772 
+L 145.358182 126.943438 
+L 150.340909 127.931228 
+L 155.323636 136.658033 
+L 170.271818 152.347163 
+L 175.254545 155.680953 
+L 180.237273 148.674815 
+L 185.22 149.383793 
+L 190.202727 136.65405 
+L 205.150909 127.919279 
+L 210.133636 127.465214 
+L 215.116364 122.358978 
+L 240.03 137.032437 
+L 245.012727 137.482519 
+L 249.995455 140.003773 
+L 254.978182 130.978241 
+L 259.960909 129.157999 
+L 279.891818 134.423557 
+L 284.874545 143.265869 
+L 289.857273 154.860451 
+L 309.788182 170.633224 
+L 314.770909 195.666527 
+L 319.753636 197.757615 
+L 324.736364 228.07639 
+L 329.719091 221.122031 
+L 344.667273 215.888338 
+L 349.65 228.841131 
+L 354.632727 215.991897 
+L 359.615455 229.14384 
+L 364.598182 227.251904 
+L 379.546364 231.736789 
+L 384.529091 219.962971 
+L 389.511818 193.941878 
+L 394.494545 198.136002 
+L 399.477273 212.510734 
+L 414.425455 204.20613 
+L 419.408182 218.13078 
+L 424.390909 216.704858 
+L 429.373636 237.20548 
+L 434.356364 258.932874 
+L 449.304545 260.876589 
+L 454.287273 246.553637 
+L 459.27 236.990397 
+L 464.252727 238.882333 
+L 469.235455 242.383411 
+L 484.183636 255.615015 
+L 489.166364 263.90767 
+L 494.149091 257.148479 
+L 499.131818 252.424613 
+L 504.114545 270.041527 
+L 519.062727 279.803917 
+L 524.045455 260.74515 
+L 529.028182 282.6 
+L 534.010909 281.297551 
+L 538.993636 268.778908 
+L 553.941818 248.266337 
+L 558.924545 244.064247 
+L 563.907273 239.790463 
+L 568.89 229.259348 
+L 573.872727 247.214818 
+L 588.820909 249.369634 
+L 593.803636 243.363235 
+L 598.786364 248.776164 
+L 603.769091 242.733917 
+L 608.751818 261.724973 
+L 623.7 258.060592 
+L 628.682727 265.847403 
+L 633.665455 263.465555 
+L 638.648182 255.901793 
+L 643.630909 255.885861 
+L 658.579091 246.697025 
+L 663.561818 255.431796 
+L 668.544545 252.826899 
+L 673.527273 250.815472 
+L 693.458182 258.247794 
+L 698.440909 252.185632 
+L 703.423636 257.514917 
+" clip-path="url(#p998a6ab966)" style="fill: none; stroke: #2b2f36; stroke-opacity: 0.75; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 105.496364 142.600704 
+L 110.479091 145.960086 
+L 115.461818 148.334305 
+L 120.444545 157.201551 
+L 135.392727 155.382456 
+L 140.375455 140.756693 
+L 145.358182 146.560114 
+L 150.340909 146.439401 
+L 155.323636 145.370904 
+L 170.271818 146.597152 
+L 175.254545 147.842192 
+L 180.237273 149.102421 
+L 185.22 144.942178 
+L 190.202727 148.652275 
+L 205.150909 144.994407 
+L 210.133636 138.922024 
+L 215.116364 139.853921 
+L 240.03 143.823072 
+L 245.012727 134.710745 
+L 249.995455 138.39897 
+L 254.978182 140.143328 
+L 259.960909 143.010265 
+L 279.891818 150.222994 
+L 284.874545 149.795846 
+L 289.857273 145.004168 
+L 309.788182 139.626854 
+L 314.770909 134.116357 
+L 319.753636 141.818605 
+L 324.736364 141.482921 
+L 329.719091 136.388633 
+L 344.667273 135.433588 
+L 349.65 134.423322 
+L 354.632727 131.800911 
+L 359.615455 129.671978 
+L 364.598182 130.570468 
+L 379.546364 134.012752 
+L 384.529091 126.715998 
+L 389.511818 126.292262 
+L 394.494545 118.801444 
+L 399.477273 121.482169 
+L 414.425455 123.988836 
+L 419.408182 120.195198 
+L 424.390909 123.878292 
+L 429.373636 122.59268 
+L 434.356364 122.531036 
+L 449.304545 119.493604 
+L 454.287273 122.371446 
+L 459.27 119.144314 
+L 464.252727 121.077973 
+L 469.235455 120.842791 
+L 484.183636 116.589271 
+L 489.166364 116.007018 
+L 494.149091 116.64064 
+L 499.131818 124.572825 
+L 504.114545 119.093345 
+L 519.062727 125.978801 
+L 524.045455 125.634414 
+L 529.028182 125.121706 
+L 534.010909 123.238893 
+L 538.993636 125.968046 
+L 553.941818 129.402873 
+L 558.924545 134.122508 
+L 563.907273 131.129576 
+L 568.89 133.546099 
+L 573.872727 126.455361 
+L 588.820909 129.068416 
+L 593.803636 123.21787 
+L 598.786364 124.951659 
+L 603.769091 129.788868 
+L 608.751818 125.677751 
+L 623.7 126.330379 
+L 628.682727 130.383958 
+L 633.665455 125.499492 
+L 638.648182 119.32073 
+L 643.630909 122.59978 
+L 658.579091 120.329618 
+L 663.561818 109.385975 
+L 668.544545 109.254194 
+L 673.527273 102.6 
+L 693.458182 104.525738 
+L 698.440909 111.771339 
+L 703.423636 111.862656 
 " clip-path="url(#p998a6ab966)" style="fill: none; stroke: #922d3e; stroke-width: 2.4; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
@@ -621,7 +644,7 @@ z
 " style="stroke: #2b2f36"/>
     </defs>
     <g clip-path="url(#p998a6ab966)">
-     <use xlink:href="#m7caf0710fe" x="703.423636" y="250.815472" style="fill: #2b2f36; stroke: #2b2f36"/>
+     <use xlink:href="#m7caf0710fe" x="703.423636" y="257.514917" style="fill: #2b2f36; stroke: #2b2f36"/>
     </g>
    </g>
    <g id="PathCollection_2">
@@ -639,17 +662,17 @@ z
 " style="stroke: #922d3e"/>
     </defs>
     <g clip-path="url(#p998a6ab966)">
-     <use xlink:href="#me386f53744" x="703.423636" y="102.6" style="fill: #922d3e; stroke: #922d3e"/>
+     <use xlink:href="#me386f53744" x="703.423636" y="111.862656" style="fill: #922d3e; stroke: #922d3e"/>
     </g>
    </g>
    <g id="legend_1">
-    <g id="line2d_18">
+    <g id="line2d_19">
      <path d="M 84.6 107.640625 
 L 94.6 107.640625 
 L 104.6 107.640625 
 " style="fill: none; stroke: #2b2f36; stroke-opacity: 0.75; stroke-width: 1.6; stroke-linecap: square"/>
     </g>
-    <g id="text_11">
+    <g id="text_12">
      <!-- KOSPI200 지수 -->
      <g transform="translate(112.6 111.140625) scale(0.1 -0.1)">
       <defs>
@@ -813,13 +836,13 @@ z
       <use xlink:href="#MalgunGothic-739" transform="translate(570.40625 0)"/>
      </g>
     </g>
-    <g id="line2d_19">
+    <g id="line2d_20">
      <path d="M 199.640625 107.640625 
 L 209.640625 107.640625 
 L 219.640625 107.640625 
 " style="fill: none; stroke: #922d3e; stroke-width: 2.4; stroke-linecap: square"/>
     </g>
-    <g id="text_12">
+    <g id="text_13">
      <!-- 발행주식 수 전략 -->
      <g transform="translate(227.640625 111.140625) scale(0.1 -0.1)">
       <defs>
@@ -1074,7 +1097,7 @@ z
     </g>
    </g>
   </g>
-  <g id="text_13">
+  <g id="text_14">
    <!-- 발행주식 수 롱숏   |   일별 모의 NAV vs KOSPI200 -->
    <g style="fill: #202738" transform="translate(75.6 28.8) scale(0.18 -0.18)">
     <defs>
@@ -1751,8 +1774,8 @@ z
     <use xlink:href="#MalgunGothicBold-12" transform="translate(2267.65625 0)"/>
    </g>
   </g>
-  <g id="text_14">
-   <!-- 2026.09.01 종가 = 1     /     최종 관측 2026.12.24 -->
+  <g id="text_15">
+   <!-- 2026.09.01 종가 = 1     /     최종 관측 2026.12.30 -->
    <g style="fill: #49566b" transform="translate(75.6 52.2) scale(0.1 -0.1)">
     <defs>
      <path id="MalgunGothic-19" d="M 2981 4069 
@@ -1983,25 +2006,29 @@ L 5075 -563
 L 4609 -563 
 z
 " transform="scale(0.015625)"/>
-     <path id="MalgunGothic-17" d="M 2703 4600 
-L 2703 1563 
-L 3309 1563 
-L 3309 1113 
-L 2703 1113 
-L 2703 0 
-L 2213 0 
-L 2213 1113 
-L 50 1113 
-L 50 1534 
-Q 728 2297 1295 3109 
-Q 1863 3922 2172 4600 
-L 2703 4600 
-z
-M 625 1563 
-L 2213 1563 
-L 2213 3831 
-Q 1613 2788 959 1981 
-L 625 1563 
+     <path id="MalgunGothic-16" d="M 416 719 
+Q 891 344 1478 344 
+Q 1959 344 2254 587 
+Q 2550 831 2550 1247 
+Q 2550 2169 1253 2169 
+L 872 2169 
+L 872 2591 
+L 1234 2591 
+Q 2388 2591 2388 3453 
+Q 2388 4250 1509 4250 
+Q 1022 4250 594 3916 
+L 594 4413 
+Q 1031 4675 1634 4675 
+Q 2184 4675 2539 4372 
+Q 2894 4069 2894 3581 
+Q 2894 2678 1972 2409 
+L 1972 2400 
+Q 2469 2356 2764 2053 
+Q 3059 1750 3059 1300 
+Q 3059 672 2604 297 
+Q 2150 -78 1450 -78 
+Q 806 -78 416 169 
+L 416 719 
 z
 " transform="scale(0.015625)"/>
     </defs>
@@ -2047,12 +2074,12 @@ z
     <use xlink:href="#MalgunGothic-14" transform="translate(2018.640625 0)"/>
     <use xlink:href="#MalgunGothic-15" transform="translate(2073.71875 0)"/>
     <use xlink:href="#MalgunGothic-11" transform="translate(2128.796875 0)"/>
-    <use xlink:href="#MalgunGothic-15" transform="translate(2150.671875 0)"/>
-    <use xlink:href="#MalgunGothic-17" transform="translate(2205.75 0)"/>
+    <use xlink:href="#MalgunGothic-16" transform="translate(2150.671875 0)"/>
+    <use xlink:href="#MalgunGothic-13" transform="translate(2205.75 0)"/>
    </g>
   </g>
-  <g id="text_15">
-   <!-- 누적 수익률  전략 +9.34%   ·   KOSPI200 -25.27%   ·   차이 +34.61%p -->
+  <g id="text_16">
+   <!-- 누적 수익률  전략 +7.18%   ·   KOSPI200 -26.83%   ·   차이 +34.01%p -->
    <g style="fill: #202738" transform="translate(75.6 69.12) scale(0.1 -0.1)">
     <defs>
      <path id="MalgunGothic-3fc" d="M 1350 3200 
@@ -2205,31 +2232,6 @@ L 3750 2122
 L 3750 1706 
 z
 " transform="scale(0.015625)"/>
-     <path id="MalgunGothic-16" d="M 416 719 
-Q 891 344 1478 344 
-Q 1959 344 2254 587 
-Q 2550 831 2550 1247 
-Q 2550 2169 1253 2169 
-L 872 2169 
-L 872 2591 
-L 1234 2591 
-Q 2388 2591 2388 3453 
-Q 2388 4250 1509 4250 
-Q 1022 4250 594 3916 
-L 594 4413 
-Q 1031 4675 1634 4675 
-Q 2184 4675 2539 4372 
-Q 2894 4069 2894 3581 
-Q 2894 2678 1972 2409 
-L 1972 2400 
-Q 2469 2356 2764 2053 
-Q 3059 1750 3059 1300 
-Q 3059 672 2604 297 
-Q 2150 -78 1450 -78 
-Q 806 -78 416 169 
-L 416 719 
-z
-" transform="scale(0.015625)"/>
      <path id="MalgunGothic-8" d="M 253 3444 
 Q 253 3997 547 4331 
 Q 841 4666 1353 4666 
@@ -2303,27 +2305,6 @@ L 2213 2031
 L 2213 1634 
 z
 " transform="scale(0.015625)"/>
-     <path id="MalgunGothic-18" d="M 3072 1403 
-Q 3072 722 2636 322 
-Q 2200 -78 1469 -78 
-Q 828 -78 516 113 
-L 516 650 
-Q 994 344 1475 344 
-Q 1969 344 2270 630 
-Q 2572 916 2572 1372 
-Q 2572 1838 2265 2092 
-Q 1959 2347 1381 2347 
-Q 994 2347 603 2300 
-L 759 4600 
-L 2869 4600 
-L 2869 4147 
-L 1206 4147 
-L 1106 2763 
-Q 1347 2784 1547 2784 
-Q 2263 2784 2667 2414 
-Q 3072 2044 3072 1403 
-z
-" transform="scale(0.015625)"/>
      <path id="MalgunGothic-96e" d="M 3803 972 
 Q 3288 1272 2848 1772 
 Q 2409 2272 2266 2663 
@@ -2385,6 +2366,27 @@ Q 3366 3759 3067 4206
 Q 2769 4653 2284 4653 
 z
 " transform="scale(0.015625)"/>
+     <path id="MalgunGothic-17" d="M 2703 4600 
+L 2703 1563 
+L 3309 1563 
+L 3309 1113 
+L 2703 1113 
+L 2703 0 
+L 2213 0 
+L 2213 1113 
+L 50 1113 
+L 50 1534 
+Q 728 2297 1295 3109 
+Q 1863 3922 2172 4600 
+L 2703 4600 
+z
+M 625 1563 
+L 2213 1563 
+L 2213 3831 
+Q 1613 2788 959 1981 
+L 625 1563 
+z
+" transform="scale(0.015625)"/>
      <path id="MalgunGothic-53" d="M 1034 481 
 L 1034 -1513 
 L 538 -1513 
@@ -2425,10 +2427,10 @@ z
     <use xlink:href="#MalgunGothic-518" transform="translate(705.46875 0)"/>
     <use xlink:href="#MalgunGothic-3" transform="translate(805.46875 0)"/>
     <use xlink:href="#MalgunGothic-e" transform="translate(840.625 0)"/>
-    <use xlink:href="#MalgunGothic-1c" transform="translate(910.6875 0)"/>
+    <use xlink:href="#MalgunGothic-1a" transform="translate(910.6875 0)"/>
     <use xlink:href="#MalgunGothic-11" transform="translate(965.765625 0)"/>
-    <use xlink:href="#MalgunGothic-16" transform="translate(987.640625 0)"/>
-    <use xlink:href="#MalgunGothic-17" transform="translate(1042.71875 0)"/>
+    <use xlink:href="#MalgunGothic-14" transform="translate(987.640625 0)"/>
+    <use xlink:href="#MalgunGothic-1b" transform="translate(1042.71875 0)"/>
     <use xlink:href="#MalgunGothic-8" transform="translate(1097.796875 0)"/>
     <use xlink:href="#MalgunGothic-3" transform="translate(1181.4375 0)"/>
     <use xlink:href="#MalgunGothic-3" transform="translate(1216.59375 0)"/>
@@ -2448,10 +2450,10 @@ z
     <use xlink:href="#MalgunGothic-3" transform="translate(1849.5 0)"/>
     <use xlink:href="#MalgunGothic-10" transform="translate(1884.65625 0)"/>
     <use xlink:href="#MalgunGothic-15" transform="translate(1925.671875 0)"/>
-    <use xlink:href="#MalgunGothic-18" transform="translate(1980.75 0)"/>
+    <use xlink:href="#MalgunGothic-19" transform="translate(1980.75 0)"/>
     <use xlink:href="#MalgunGothic-11" transform="translate(2035.828125 0)"/>
-    <use xlink:href="#MalgunGothic-15" transform="translate(2057.703125 0)"/>
-    <use xlink:href="#MalgunGothic-1a" transform="translate(2112.78125 0)"/>
+    <use xlink:href="#MalgunGothic-1b" transform="translate(2057.703125 0)"/>
+    <use xlink:href="#MalgunGothic-16" transform="translate(2112.78125 0)"/>
     <use xlink:href="#MalgunGothic-8" transform="translate(2167.859375 0)"/>
     <use xlink:href="#MalgunGothic-3" transform="translate(2251.5 0)"/>
     <use xlink:href="#MalgunGothic-3" transform="translate(2286.65625 0)"/>
@@ -2467,13 +2469,13 @@ z
     <use xlink:href="#MalgunGothic-16" transform="translate(2789.53125 0)"/>
     <use xlink:href="#MalgunGothic-17" transform="translate(2844.609375 0)"/>
     <use xlink:href="#MalgunGothic-11" transform="translate(2899.6875 0)"/>
-    <use xlink:href="#MalgunGothic-19" transform="translate(2921.5625 0)"/>
+    <use xlink:href="#MalgunGothic-13" transform="translate(2921.5625 0)"/>
     <use xlink:href="#MalgunGothic-14" transform="translate(2976.640625 0)"/>
     <use xlink:href="#MalgunGothic-8" transform="translate(3031.71875 0)"/>
     <use xlink:href="#MalgunGothic-53" transform="translate(3115.359375 0)"/>
    </g>
   </g>
-  <g id="text_16">
+  <g id="text_17">
    <!-- 각 거래일 종가 평가 · 첫날 일수익률은 CSV에 별도로 표시 · KOSPI200 가격지수: 네이버페이 증권 -->
    <g style="fill: #536070" transform="translate(75.6 340.2) scale(0.09 -0.09)">
     <defs>
